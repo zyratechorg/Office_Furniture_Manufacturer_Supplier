@@ -4093,6 +4093,45 @@ body.dark .contact-social a[title="YouTube"]:hover {
   }
 }
 
+/* ==========================================================================
+   V39: HOME 2 TRENDING SYSTEMS EQUAL CARD SIZES IN TABLET VIEW (601px-900px)
+   ========================================================================== */
+@media (min-width: 601px) and (max-width: 900px) {
+  .trending-collection .trend-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+    align-items: stretch !important;
+  }
+
+  .trending-collection .trend-card,
+  .trending-collection .trend-feature {
+    grid-column: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+  }
+
+  .trending-collection .trend-grid > :nth-child(3):last-child {
+    grid-column: 1 / -1 !important;
+    justify-self: center !important;
+    width: calc((100% - 20px) / 2) !important;
+    max-width: calc((100% - 20px) / 2) !important;
+  }
+
+  .trending-collection .trend-image,
+  .trending-collection .trend-feature .trend-image {
+    height: 240px !important;
+    flex: 0 0 240px !important;
+  }
+
+  .trending-collection .trend-copy h3 {
+    min-height: 2.45em !important;
+  }
+}
+
+
 
 
 
